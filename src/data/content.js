@@ -2,7 +2,7 @@ export const personal = {
   name: "Piyush Yadav",
   title: "Frontend Developer",
   tagline:
-    "I build modern, scalable web experiences — from polished interfaces to AI-powered applications that feel fast, intentional, and production-ready.",
+    "I build scalable, high-performance web applications using React, TypeScript, and modern frontend technologies — from polished user interfaces to AI-powered products optimized for speed and real-world use.",
   email: "piyushyadav970@gmail.com",
   github: "https://github.com/piyushy-817",
   linkedin: "https://www.linkedin.com/in/mr-piyush-yadav14/",

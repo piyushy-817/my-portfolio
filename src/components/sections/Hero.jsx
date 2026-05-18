@@ -89,7 +89,7 @@ export default function Hero() {
           className="mt-20 hidden items-center gap-8 border-t border-white/[0.06] pt-8 sm:flex"
         >
           {[
-            { value: "3+", label: "Years experience" },
+            { value: "3.5+", label: "Years experience" },
             { value: "25+", label: "Core skills" },
             { value: "React", label: "Primary stack" },
           ].map((stat) => (
