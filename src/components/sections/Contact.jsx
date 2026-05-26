@@ -41,7 +41,7 @@ export default function Contact() {
             <SectionHeader
               label="Contact"
               title="Let's build something together"
-              description="Open to frontend roles, contract work, and collaborations with European startups and product teams."
+              description="Open to frontend roles, contract work, and collaborations with product teams globally."
               className="mb-12"
             />
 
