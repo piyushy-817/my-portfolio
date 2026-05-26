@@ -5,7 +5,7 @@ export const personal = {
     "I build scalable, high-performance web applications using React, TypeScript, and modern frontend technologies — from polished user interfaces to AI-powered products optimized for speed and real-world use.",
   email: "piyushyadav970@gmail.com",
   github: "https://github.com/piyushy-817",
-  linkedin: "https://www.linkedin.com/in/mr-piyush-yadav14/",
+  linkedin: "www.linkedin.com/in/piyushyadav-dev",
   resume:
     "https://drive.google.com/file/d/1XBBqtGm5osdhEnhsiu-C-6E9U2RdrCFk/view?usp=sharing",
 };
